@@ -1,0 +1,287 @@
+{
+ "count": 10,
+ "current_timestamp": "20261221135340",
+ "item": [
+  {
+   "item_code": "4524785657328",
+   "item_name": "ポテト スープチーノ®",
+   "item_label": null,
+   "price_in_vat": 500,
+   "price_in_vat_min": 500,
+   "price_in_vat_max": 540,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785657328/4524785657328_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-coffee",
+   "brand_name": "STARBUCKS COFFEE",
+   "purchase_methods": [
+    "STARBUCKS_COFFEE"
+   ],
+   "certain_stores": false,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785034938",
+   "item_name": "ホワイト チョコレート ミルク",
+   "item_label": null,
+   "price_in_vat": 470,
+   "price_in_vat_min": 470,
+   "price_in_vat_max": 620,
+   "price_starts_from": true,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785034938/4524785034938_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-coffee",
+   "brand_name": "STARBUCKS COFFEE",
+   "purchase_methods": [
+    "STARBUCKS_COFFEE"
+   ],
+   "certain_stores": false,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785000674",
+   "item_name": "ココア",
+   "item_label": null,
+   "price_in_vat": 470,
+   "price_in_vat_min": 470,
+   "price_in_vat_max": 620,
+   "price_starts_from": true,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785000674/4524785000674_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-coffee",
+   "brand_name": "STARBUCKS COFFEE",
+   "purchase_methods": [
+    "STARBUCKS_COFFEE"
+   ],
+   "certain_stores": false,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785000735",
+   "item_name": "ミルク",
+   "item_label": null,
+   "price_in_vat": 420,
+   "price_in_vat_min": 420,
+   "price_in_vat_max": 570,
+   "price_starts_from": true,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785000735/4524785000735_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-coffee",
+   "brand_name": "STARBUCKS COFFEE",
+   "purchase_methods": [
+    "STARBUCKS_COFFEE"
+   ],
+   "certain_stores": false,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785000858",
+   "item_name": "キッズ ココア",
+   "item_label": null,
+   "price_in_vat": 231,
+   "price_in_vat_min": 231,
+   "price_in_vat_max": 231,
+   "price_starts_from": true,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785000858/4524785000858_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-coffee",
+   "brand_name": "STARBUCKS COFFEE",
+   "purchase_methods": [
+    "STARBUCKS_COFFEE"
+   ],
+   "certain_stores": false,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785000865",
+   "item_name": "キッズ ミルク",
+   "item_label": null,
+   "price_in_vat": 231,
+   "price_in_vat_min": 231,
+   "price_in_vat_max": 231,
+   "price_starts_from": true,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785000865/4524785000865_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-coffee",
+   "brand_name": "STARBUCKS COFFEE",
+   "purchase_methods": [
+    "STARBUCKS_COFFEE"
+   ],
+   "certain_stores": false,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785216341",
+   "item_name": "be juicy ! kids （アップルミックス）",
+   "item_label": null,
+   "price_in_vat": 270,
+   "price_in_vat_min": 270,
+   "price_in_vat_max": 270,
+   "price_starts_from": true,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785216341/4524785216341_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-coffee",
+   "brand_name": "STARBUCKS COFFEE",
+   "purchase_methods": [
+    "STARBUCKS_COFFEE"
+   ],
+   "certain_stores": false,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785216334",
+   "item_name": "be juicy ! kids （オレンジミックス）",
+   "item_label": null,
+   "price_in_vat": 270,
+   "price_in_vat_min": 270,
+   "price_in_vat_max": 270,
+   "price_starts_from": true,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785216334/4524785216334_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-coffee",
+   "brand_name": "STARBUCKS COFFEE",
+   "purchase_methods": [
+    "STARBUCKS_COFFEE"
+   ],
+   "certain_stores": false,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785581661",
+   "item_name": "クラシック チョコレート クリーム",
+   "item_label": null,
+   "price_in_vat": 750,
+   "price_in_vat_min": 750,
+   "price_in_vat_max": 750,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785581661/4524785581661_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785374188",
+   "item_name": "バニラ クリーム",
+   "item_label": null,
+   "price_in_vat": 750,
+   "price_in_vat_min": 750,
+   "price_in_vat_max": 750,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785374188/4524785374188_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  }
+ ],
+ "aggs": {
+  "purchase_methods": [
+   {
+    "key": "STARBUCKS_COFFEE",
+    "doc_count": 8
+   },
+   {
+    "key": "RESERVE_ROASTERY_TOKYO",
+    "doc_count": 2
+   }
+  ],
+  "inventory": false,
+  "online_store_only_priority": false,
+  "brand": [
+   {
+    "key": "starbucks-coffee",
+    "doc_count": 8
+   },
+   {
+    "key": "starbucks-reserve-roastery-tokyo",
+    "doc_count": 2
+   }
+  ],
+  "price": [
+   {
+    "key": "*-1000.0",
+    "to": 1000,
+    "doc_count": 20
+   },
+   {
+    "key": "1000.0-1500.0",
+    "from": 1000,
+    "to": 1500,
+    "doc_count": 0
+   },
+   {
+    "key": "1500.0-3000.0",
+    "from": 1500,
+    "to": 3000,
+    "doc_count": 0
+   },
+   {
+    "key": "3000.0-5000.0",
+    "from": 3000,
+    "to": 5000,
+    "doc_count": 0
+   },
+   {
+    "key": "5000.0-*",
+    "from": 5000,
+    "doc_count": 0
+   }
+  ],
+  "bean_classification": [],
+  "blend_and_single_origin": [],
+  "country_code_of_origin": [],
+  "whole_bean_acidity": [],
+  "whole_bean_body": [],
+  "grind_and_type": [],
+  "handling_md": []
+ }
+}

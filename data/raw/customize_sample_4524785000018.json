@@ -1,0 +1,921 @@
+{
+ "updated_date": "2026/12/02",
+ "group1_list_path": "beverage",
+ "group2_list_path": "brewed coffee",
+ "group2_name": "コーヒー",
+ "menu_group_code": "0000000000655",
+ "selling_store_name": "STARBUCKS_",
+ "selling_store_code": "01",
+ "base_product_code": "4524785000018",
+ "product_code": "4524785000018",
+ "product_name": "ブリュード コーヒー",
+ "hot_or_iced": "HOT",
+ "has_hot_and_iced": true,
+ "cup_size": "1",
+ "cup_size_name": "ショート",
+ "irregular_label_name": "",
+ "irregular_label_detail_cls": "",
+ "irregular_label_detail_name": "",
+ "hot_or_iced_label": "HOT/ICED",
+ "is_only_ea": false,
+ "size_jan_list": [
+  {
+   "product_code": "4524785000018",
+   "cup_size": "1",
+   "cup_size_name": "ショート",
+   "irregular_label_detail_cls": "",
+   "irregular_label_detail_name": "",
+   "irregular_label_detail_seq": "",
+   "hot_or_iced": "HOT"
+  },
+  {
+   "product_code": "4524785000070",
+   "cup_size": "1",
+   "cup_size_name": "ショート",
+   "irregular_label_detail_cls": "",
+   "irregular_label_detail_name": "",
+   "irregular_label_detail_seq": "",
+   "hot_or_iced": "ICED"
+  },
+  {
+   "product_code": "4524785000025",
+   "cup_size": "2",
+   "cup_size_name": "トール",
+   "irregular_label_detail_cls": "",
+   "irregular_label_detail_name": "",
+   "irregular_label_detail_seq": "",
+   "hot_or_iced": "HOT"
+  },
+  {
+   "product_code": "4524785000087",
+   "cup_size": "2",
+   "cup_size_name": "トール",
+   "irregular_label_detail_cls": "",
+   "irregular_label_detail_name": "",
+   "irregular_label_detail_seq": "",
+   "hot_or_iced": "ICED"
+  },
+  {
+   "product_code": "4524785000032",
+   "cup_size": "3",
+   "cup_size_name": "グランデ",
+   "irregular_label_detail_cls": "",
+   "irregular_label_detail_name": "",
+   "irregular_label_detail_seq": "",
+   "hot_or_iced": "HOT"
+  },
+  {
+   "product_code": "4524785000094",
+   "cup_size": "3",
+   "cup_size_name": "グランデ",
+   "irregular_label_detail_cls": "",
+   "irregular_label_detail_name": "",
+   "irregular_label_detail_seq": "",
+   "hot_or_iced": "ICED"
+  },
+  {
+   "product_code": "4524785038493",
+   "cup_size": "4",
+   "cup_size_name": "ベンティ",
+   "irregular_label_detail_cls": "",
+   "irregular_label_detail_name": "",
+   "irregular_label_detail_seq": "",
+   "hot_or_iced": "ICED"
+  },
+  {
+   "product_code": "4524785064508",
+   "cup_size": "4",
+   "cup_size_name": "ベンティ",
+   "irregular_label_detail_cls": "",
+   "irregular_label_detail_name": "",
+   "irregular_label_detail_seq": "",
+   "hot_or_iced": "HOT"
+  }
+ ],
+ "materials": [
+  {
+   "material_jan": "4524785004528",
+   "material_name_ja": "【ＡＶＥ】コーヒーマメ　ＡＶＥ　※カウント対象外",
+   "recipe_info_cls": "1",
+   "milk_flg": "",
+   "nutritions": {
+    "calory": "12.576529",
+    "protein": "0.754586",
+    "lipid": "0.000000",
+    "carbohydrate": "2.263757",
+    "salt_eq": "0.009614",
+    "sodium": "3.772929",
+    "dietary_fiber": "0.503008",
+    "saturated_fatty_acids": "0.000000",
+    "sugar": "1.760750",
+    "potassium": "276.683925",
+    "trans_fatty_acids": "0.000000",
+    "caffeine": "188.720400",
+    "alcohol": ""
+   },
+   "allergens": [],
+   "origins": []
+  }
+ ],
+ "customize_combination_groups": {
+  "エスプレッソショット": {
+   "group_name": "エスプレッソショット",
+   "combinations": {
+    "SHOT_002": {
+     "combinationCode": "SHOT_002",
+     "combination_name": "エスプレッソショット/ディカフェエスプレッソショットの追加",
+     "customizes": [
+      {
+       "default_flg": 1,
+       "customize_jan": null,
+       "customize_code": "SHOT_002_DEFAULT",
+       "customize_name": "追加しない",
+       "note": null,
+       "quantity": 0
+      },
+      {
+       "default_flg": 0,
+       "customize_jan": "4524785000490",
+       "customize_code": "SHOT_002_001",
+       "customize_name": "ｼｮｯﾄ 追加",
+       "note": "1ショット分の量で栄養成分情報を表示します",
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785317833",
+         "material_name_ja": "【ＡＶＥ】エスプレッソ　ＡＶＥ　※カウント対象外",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "5.321347",
+          "protein": "0.384300",
+          "lipid": "0.000000",
+          "carbohydrate": "1.123400",
+          "salt_eq": "0.000000",
+          "sodium": "0.000000",
+          "dietary_fiber": "0.325228",
+          "saturated_fatty_acids": "0.011858",
+          "sugar": "0.798173",
+          "potassium": "123.573312",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "79.788000",
+          "alcohol": ""
+         },
+         "allergens": [],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      },
+      {
+       "default_flg": 0,
+       "customize_jan": "4524785519329",
+       "customize_code": "SHOT_002_002",
+       "customize_name": "2 ｼｮｯﾄ 追加",
+       "note": "2ショット分の量で栄養成分情報を表示します",
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785317833",
+         "material_name_ja": "【ＡＶＥ】エスプレッソ　ＡＶＥ　※カウント対象外",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "10.649964",
+          "protein": "0.769125",
+          "lipid": "0.000000",
+          "carbohydrate": "2.248336",
+          "salt_eq": "0.000000",
+          "sodium": "0.000000",
+          "dietary_fiber": "0.650900",
+          "saturated_fatty_acids": "0.023733",
+          "sugar": "1.597436",
+          "potassium": "247.315440",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "159.685000",
+          "alcohol": ""
+         },
+         "allergens": [],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      },
+      {
+       "default_flg": 0,
+       "customize_jan": "4524785519336",
+       "customize_code": "SHOT_002_003",
+       "customize_name": "3 ｼｮｯﾄ 追加",
+       "note": "3ショット分の量で栄養成分情報を表示します",
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785317833",
+         "material_name_ja": "【ＡＶＥ】エスプレッソ　ＡＶＥ　※カウント対象外",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "15.971311",
+          "protein": "1.153425",
+          "lipid": "0.000000",
+          "carbohydrate": "3.371736",
+          "salt_eq": "0.000000",
+          "sodium": "0.000000",
+          "dietary_fiber": "0.976127",
+          "saturated_fatty_acids": "0.035591",
+          "sugar": "2.395609",
+          "potassium": "370.888752",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "239.473000",
+          "alcohol": ""
+         },
+         "allergens": [],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      },
+      {
+       "default_flg": 0,
+       "customize_jan": "4524785474369",
+       "customize_code": "SHOT_002_004",
+       "customize_name": "ﾃﾞｨｶﾌｪ ｼｮｯﾄ 追加",
+       "note": "1ショット分の量で栄養成分情報を表示します",
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785448216",
+         "material_name_ja": "ＤＥＳ　１ｌｂ　ＪＰ",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "6.214962",
+          "protein": "0.295982",
+          "lipid": "0.059211",
+          "carbohydrate": "1.272598",
+          "salt_eq": "0.001243",
+          "sodium": "0.473542",
+          "dietary_fiber": "0.266376",
+          "saturated_fatty_acids": "0.026608",
+          "sugar": "1.006222",
+          "potassium": "153.598451",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "6.798300",
+          "alcohol": ""
+         },
+         "allergens": [],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      },
+      {
+       "default_flg": 0,
+       "customize_jan": "4524785485099",
+       "customize_code": "SHOT_002_005",
+       "customize_name": "ﾃﾞｨｶﾌｪ 2 ｼｮｯﾄ 追加",
+       "note": "2ショット分の量で栄養成分情報を表示します",
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785448216",
+         "material_name_ja": "ＤＥＳ　１ｌｂ　ＪＰ",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "12.429924",
+          "protein": "0.591964",
+          "lipid": "0.118422",
+          "carbohydrate": "2.545196",
+          "salt_eq": "0.002485",
+          "sodium": "0.947084",
+          "dietary_fiber": "0.532753",
+          "saturated_fatty_acids": "0.053217",
+          "sugar": "2.012443",
+          "potassium": "307.196902",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "13.596600",
+          "alcohol": ""
+         },
+         "allergens": [],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      },
+      {
+       "default_flg": 0,
+       "customize_jan": "4524785485105",
+       "customize_code": "SHOT_002_006",
+       "customize_name": "ﾃﾞｨｶﾌｪ 3 ｼｮｯﾄ 追加",
+       "note": "3ショット分の量で栄養成分情報を表示します",
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785448216",
+         "material_name_ja": "ＤＥＳ　１ｌｂ　ＪＰ",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "18.636384",
+          "protein": "0.887541",
+          "lipid": "0.177552",
+          "carbohydrate": "3.816053",
+          "salt_eq": "0.003726",
+          "sodium": "1.419978",
+          "dietary_fiber": "0.798765",
+          "saturated_fatty_acids": "0.079789",
+          "sugar": "3.017288",
+          "potassium": "460.585232",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "20.385600",
+          "alcohol": ""
+         },
+         "allergens": [],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      }
+     ]
+    }
+   }
+  },
+  "シロップ": {
+   "group_name": "シロップ",
+   "combinations": {
+    "GBSYRUP_001": {
+     "combinationCode": "GBSYRUP_001",
+     "combination_name": "【期間限定】ジンジャーブレッドフレーバーシロップの追加",
+     "customizes": [
+      {
+       "default_flg": 1,
+       "customize_jan": null,
+       "customize_code": "GBSYRUP_001_DEFAULT",
+       "customize_name": "追加しない",
+       "note": null,
+       "quantity": 0
+      },
+      {
+       "default_flg": 0,
+       "customize_jan": "4524785044494",
+       "customize_code": "GBSYRUP_001_001",
+       "customize_name": "ｼﾞﾝｼﾞｬｰﾌﾞﾚｯﾄﾞﾌﾚｰﾊﾞｰｼﾛｯﾌﾟ追加",
+       "note": null,
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785030336",
+         "material_name_ja": "ジンジャーブレッドフレーバーシロップ１Ｌ",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "20.895705",
+          "protein": "0.000000",
+          "lipid": "0.000000",
+          "carbohydrate": "5.141250",
+          "salt_eq": "0.001785",
+          "sodium": "0.712500",
+          "dietary_fiber": "0.000000",
+          "saturated_fatty_acids": "0.000000",
+          "sugar": "5.141250",
+          "potassium": "0.104063",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "0.000000",
+          "alcohol": ""
+         },
+         "allergens": [],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      }
+     ]
+    },
+    "SYRUP_001": {
+     "combinationCode": "SYRUP_001",
+     "combination_name": "シロップの追加",
+     "customizes": {
+      "0": {
+       "default_flg": 1,
+       "customize_jan": null,
+       "customize_code": "SYRUP_001_DEFAULT",
+       "customize_name": "追加しない",
+       "note": null,
+       "quantity": 0
+      },
+      "1": {
+       "default_flg": 0,
+       "customize_jan": "4524785039841",
+       "customize_code": "SYRUP_001_004",
+       "customize_name": "ﾁｮｺﾚｰﾄｼﾛｯﾌﾟ追加",
+       "note": "1ポンプ分の量で栄養成分情報を表示します",
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785276642",
+         "material_name_ja": "チョコレートソース２０００ｇ",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "54.540000",
+          "protein": "0.612000",
+          "lipid": "1.080000",
+          "carbohydrate": "10.998000",
+          "salt_eq": "0.001980",
+          "sodium": "0.792000",
+          "dietary_fiber": "0.774000",
+          "saturated_fatty_acids": "0.243000",
+          "sugar": "10.224000",
+          "potassium": "93.600000",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "4.680000",
+          "alcohol": ""
+         },
+         "allergens": [
+          "soybean"
+         ],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      },
+      "2": {
+       "default_flg": 0,
+       "customize_jan": "4524785039858",
+       "customize_code": "SYRUP_001_005",
+       "customize_name": "ﾎﾜｲﾄﾓｶｼﾛｯﾌﾟ追加",
+       "note": "1ポンプ分の量で栄養成分情報を表示します",
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785375727",
+         "material_name_ja": "【発注・棚卸】ホワイトモカフレーバーシロップ",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "52.282100",
+          "protein": "0.647140",
+          "lipid": "0.766350",
+          "carbohydrate": "10.694840",
+          "salt_eq": "0.085150",
+          "sodium": "34.911500",
+          "dietary_fiber": "0.017030",
+          "saturated_fatty_acids": "0.681200",
+          "sugar": "10.677810",
+          "potassium": "34.570900",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "0.000000",
+          "alcohol": ""
+         },
+         "allergens": [
+          "milk"
+         ],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      },
+      "3": {
+       "default_flg": 0,
+       "customize_jan": "4524785041547",
+       "customize_code": "SYRUP_001_006",
+       "customize_name": "ﾁｬｲｼﾛｯﾌﾟ追加",
+       "note": "トールサイズ分の量で栄養成分情報を表示します",
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785630079",
+         "material_name_ja": "チャイコンセントレート２０２６０７",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "103.200000",
+          "protein": "0.000000",
+          "lipid": "0.000000",
+          "carbohydrate": "25.800000",
+          "salt_eq": "0.022860",
+          "sodium": "9.000000",
+          "dietary_fiber": "0.000000",
+          "saturated_fatty_acids": "0.000000",
+          "sugar": "25.800000",
+          "potassium": "26.760000",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "7.800000",
+          "alcohol": ""
+         },
+         "allergens": [],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      },
+      "5": {
+       "default_flg": 0,
+       "customize_jan": "4524785633087",
+       "customize_code": "SYRUP_001_008",
+       "customize_name": "ﾊﾞﾆﾗﾋﾞｰﾝﾌﾚｰﾊﾞｰｼﾛｯﾌﾟ追加",
+       "note": null,
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785622951",
+         "material_name_ja": "バニラビーンシロップ１．２リットル",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "21.587700",
+          "protein": "0.000000",
+          "lipid": "0.000000",
+          "carbohydrate": "5.401680",
+          "salt_eq": "0.006660",
+          "sodium": "2.539170",
+          "dietary_fiber": "0.000000",
+          "saturated_fatty_acids": "0.000000",
+          "sugar": "5.401680",
+          "potassium": "0.580110",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "0.000000",
+          "alcohol": ""
+         },
+         "allergens": [],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      }
+     }
+    }
+   }
+  },
+  "ソース": {
+   "group_name": "ソース",
+   "combinations": {
+    "SOURCE_001": {
+     "combinationCode": "SOURCE_001",
+     "combination_name": "ソースの追加",
+     "customizes": [
+      {
+       "default_flg": 1,
+       "customize_jan": null,
+       "customize_code": "SOURCE_001_DEFAULT",
+       "customize_name": "追加しない",
+       "note": null,
+       "quantity": 0
+      },
+      {
+       "default_flg": 0,
+       "customize_jan": "4524785039834",
+       "customize_code": "SOURCE_001_001",
+       "customize_name": "ｷｬﾗﾒﾙｿｰｽ追加",
+       "note": "トールサイズ分の量で栄養成分情報を表示します",
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785622968",
+         "material_name_ja": "キャラメルソース２０２６０４",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "17.100000",
+          "protein": "0.045000",
+          "lipid": "0.666000",
+          "carbohydrate": "2.745000",
+          "salt_eq": "0.018900",
+          "sodium": "7.470000",
+          "dietary_fiber": "0.018000",
+          "saturated_fatty_acids": "0.403650",
+          "sugar": "2.727000",
+          "potassium": "4.680000",
+          "trans_fatty_acids": "0.032400",
+          "caffeine": "0.000000",
+          "alcohol": ""
+         },
+         "allergens": [
+          "milk",
+          "soybean"
+         ],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      },
+      {
+       "default_flg": 0,
+       "customize_jan": "4524785039865",
+       "customize_code": "SOURCE_001_002",
+       "customize_name": "ﾁｮｺﾚｰﾄｿｰｽ追加",
+       "note": "トールサイズ分の量で栄養成分情報を表示します",
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785276642",
+         "material_name_ja": "チョコレートソース２０００ｇ",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "13.635000",
+          "protein": "0.153000",
+          "lipid": "0.270000",
+          "carbohydrate": "2.749500",
+          "salt_eq": "0.000495",
+          "sodium": "0.198000",
+          "dietary_fiber": "0.193500",
+          "saturated_fatty_acids": "0.060750",
+          "sugar": "2.556000",
+          "potassium": "23.400000",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "1.170000",
+          "alcohol": ""
+         },
+         "allergens": [
+          "soybean"
+         ],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      }
+     ]
+    }
+   }
+  },
+  "ホイップクリーム": {
+   "group_name": "ホイップクリーム",
+   "combinations": {
+    "WHIP_001": {
+     "combinationCode": "WHIP_001",
+     "combination_name": "ドリンクへのホイップクリームの追加",
+     "customizes": [
+      {
+       "default_flg": 1,
+       "customize_jan": null,
+       "customize_code": "WHIP_001_DEFAULT",
+       "customize_name": "追加しない",
+       "note": null,
+       "quantity": 0
+      },
+      {
+       "default_flg": 0,
+       "customize_jan": "4524785000506",
+       "customize_code": "WHIP_001_001",
+       "customize_name": "ﾎｲｯﾌﾟｸﾘｰﾑ追加(通常量)",
+       "note": "フラペチーノ® トールサイズ分の量で栄養成分情報を表示します",
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785000957",
+         "material_name_ja": "【ＡＶＥ】ホイップクリーム",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "82.110000",
+          "protein": "0.357000",
+          "lipid": "8.505000",
+          "carbohydrate": "1.050000",
+          "salt_eq": "0.028770",
+          "sodium": "11.319000",
+          "dietary_fiber": "0.000000",
+          "saturated_fatty_acids": "5.439000",
+          "sugar": "1.050000",
+          "potassium": "17.787000",
+          "trans_fatty_acids": "0.073500",
+          "caffeine": "0.000000",
+          "alcohol": ""
+         },
+         "allergens": [
+          "milk",
+          "soybean"
+         ],
+         "origins": []
+        },
+        {
+         "material_jan": "4524785113848",
+         "material_name_ja": "亜酸化窒素ガス２．２ｋｇ",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "0.000000",
+          "protein": "0.000000",
+          "lipid": "0.000000",
+          "carbohydrate": "0.000000",
+          "salt_eq": "0.000000",
+          "sodium": "0.000000",
+          "dietary_fiber": "0.000000",
+          "saturated_fatty_acids": "0.000000",
+          "sugar": "0.000000",
+          "potassium": "0.000000",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "0.000000",
+          "alcohol": ""
+         },
+         "allergens": [],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      },
+      {
+       "default_flg": 0,
+       "customize_jan": "4524785000506",
+       "customize_code": "WHIP_001_002",
+       "customize_name": "ﾎｲｯﾌﾟｸﾘｰﾑ追加(多め)",
+       "note": "フラペチーノ® トールサイズ分の量で栄養成分情報を表示します",
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785000957",
+         "material_name_ja": "【ＡＶＥ】ホイップクリーム",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "82.110000",
+          "protein": "0.357000",
+          "lipid": "8.505000",
+          "carbohydrate": "1.050000",
+          "salt_eq": "0.028770",
+          "sodium": "11.319000",
+          "dietary_fiber": "0.000000",
+          "saturated_fatty_acids": "5.439000",
+          "sugar": "1.050000",
+          "potassium": "17.787000",
+          "trans_fatty_acids": "0.073500",
+          "caffeine": "0.000000",
+          "alcohol": ""
+         },
+         "allergens": [
+          "milk",
+          "soybean"
+         ],
+         "origins": []
+        },
+        {
+         "material_jan": "4524785113848",
+         "material_name_ja": "亜酸化窒素ガス２．２ｋｇ",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "0.000000",
+          "protein": "0.000000",
+          "lipid": "0.000000",
+          "carbohydrate": "0.000000",
+          "salt_eq": "0.000000",
+          "sodium": "0.000000",
+          "dietary_fiber": "0.000000",
+          "saturated_fatty_acids": "0.000000",
+          "sugar": "0.000000",
+          "potassium": "0.000000",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "0.000000",
+          "alcohol": ""
+         },
+         "allergens": [],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      },
+      {
+       "default_flg": 0,
+       "customize_jan": "4524785000506",
+       "customize_code": "WHIP_001_003",
+       "customize_name": "ﾎｲｯﾌﾟｸﾘｰﾑ追加(少なめ)",
+       "note": "フラペチーノ® トールサイズ分の量で栄養成分情報を表示します",
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785000957",
+         "material_name_ja": "【ＡＶＥ】ホイップクリーム",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "82.110000",
+          "protein": "0.357000",
+          "lipid": "8.505000",
+          "carbohydrate": "1.050000",
+          "salt_eq": "0.028770",
+          "sodium": "11.319000",
+          "dietary_fiber": "0.000000",
+          "saturated_fatty_acids": "5.439000",
+          "sugar": "1.050000",
+          "potassium": "17.787000",
+          "trans_fatty_acids": "0.073500",
+          "caffeine": "0.000000",
+          "alcohol": ""
+         },
+         "allergens": [
+          "milk",
+          "soybean"
+         ],
+         "origins": []
+        },
+        {
+         "material_jan": "4524785113848",
+         "material_name_ja": "亜酸化窒素ガス２．２ｋｇ",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "0.000000",
+          "protein": "0.000000",
+          "lipid": "0.000000",
+          "carbohydrate": "0.000000",
+          "salt_eq": "0.000000",
+          "sodium": "0.000000",
+          "dietary_fiber": "0.000000",
+          "saturated_fatty_acids": "0.000000",
+          "sugar": "0.000000",
+          "potassium": "0.000000",
+          "trans_fatty_acids": "0.000000",
+          "caffeine": "0.000000",
+          "alcohol": ""
+         },
+         "allergens": [],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      }
+     ]
+    }
+   }
+  },
+  "果肉のカスタマイズ": {
+   "group_name": "果肉のカスタマイズ",
+   "combinations": {
+    "AOMORI_002": {
+     "combinationCode": "AOMORI_002",
+     "combination_name": "【地域限定】青森りんご果肉の追加",
+     "customizes": [
+      {
+       "default_flg": 1,
+       "customize_jan": null,
+       "customize_code": "AOMORI_002_DEFAULT",
+       "customize_name": "追加しない",
+       "note": null,
+       "quantity": 0
+      },
+      {
+       "default_flg": 0,
+       "customize_jan": "4524785648920",
+       "customize_code": "AOMORI_002_001",
+       "customize_name": "青森りんご果肉の追加",
+       "note": null,
+       "quantity": 1,
+       "add_materials": [
+        {
+         "material_jan": "4524785425651",
+         "material_name_ja": "クラシックシロップ１．２リットル",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "7.203233",
+          "protein": "0.000000",
+          "lipid": "0.000000",
+          "carbohydrate": "1.797473",
+          "salt_eq": "0.000000",
+          "sodium": "",
+          "dietary_fiber": "",
+          "saturated_fatty_acids": "",
+          "sugar": "",
+          "potassium": "",
+          "trans_fatty_acids": "",
+          "caffeine": "",
+          "alcohol": ""
+         },
+         "allergens": [],
+         "origins": []
+        },
+        {
+         "material_jan": "4524785644267",
+         "material_name_ja": "ＪＢ原＿青森　りんごプレザーブ",
+         "recipe_info_cls": "1",
+         "milk_flg": "",
+         "nutritions": {
+          "calory": "38.138100",
+          "protein": "0.053340",
+          "lipid": "0.000000",
+          "carbohydrate": "9.467850",
+          "salt_eq": "0.000800",
+          "sodium": "",
+          "dietary_fiber": "",
+          "saturated_fatty_acids": "",
+          "sugar": "",
+          "potassium": "",
+          "trans_fatty_acids": "",
+          "caffeine": "",
+          "alcohol": ""
+         },
+         "allergens": [
+          "apple"
+         ],
+         "origins": []
+        }
+       ],
+       "delete_materials": []
+      }
+     ]
+    }
+   }
+  }
+ }
+}

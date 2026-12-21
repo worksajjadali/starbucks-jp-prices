@@ -1,0 +1,631 @@
+{
+ "count": 26,
+ "current_timestamp": "20261221135342",
+ "item": [
+  {
+   "item_code": "4524785655584",
+   "item_name": "ストロベリー フィズ No.68 with バレルエイジド アロマ",
+   "item_label": null,
+   "price_in_vat": 2500,
+   "price_in_vat_min": 2500,
+   "price_in_vat_max": 2500,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785655584/4524785655584_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785655591",
+   "item_name": "ストロベリー フィズ No.68 with バレルエイジド アロマ （スピリットフリー）",
+   "item_label": null,
+   "price_in_vat": 1900,
+   "price_in_vat_min": 1900,
+   "price_in_vat_max": 1900,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785655591/4524785655591_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785580916",
+   "item_name": "ティバーナ™ スプリッツァー ジョイフルメドレー",
+   "item_label": null,
+   "price_in_vat": 2200,
+   "price_in_vat_min": 2200,
+   "price_in_vat_max": 2200,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785580916/4524785580916_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785580923",
+   "item_name": "ジョイフルメドレー ティー ソーダ",
+   "item_label": null,
+   "price_in_vat": 1700,
+   "price_in_vat_min": 1700,
+   "price_in_vat_max": 1700,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785580923/4524785580923_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4580619161096",
+   "item_name": "ロースタリー アンバーエール",
+   "item_label": null,
+   "price_in_vat": 1200,
+   "price_in_vat_min": 1200,
+   "price_in_vat_max": 1200,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4580619161096/4580619161096_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785632592",
+   "item_name": "ブラン ド ヨイチ キュベ ガストロノミック シンフォニー ジャスミン",
+   "item_label": null,
+   "price_in_vat": 2500,
+   "price_in_vat_min": 2500,
+   "price_in_vat_max": 2500,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785632592/4524785632592_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785632608",
+   "item_name": "ロゼ ド ヨイチ キュベ ガストロノミック シンフォニー ライムエード",
+   "item_label": null,
+   "price_in_vat": 2500,
+   "price_in_vat_min": 2500,
+   "price_in_vat_max": 2500,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785632608/4524785632608_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785614024",
+   "item_name": "ティバーナ™ 石臼抹茶 マティーニ",
+   "item_label": null,
+   "price_in_vat": 2200,
+   "price_in_vat_min": 2200,
+   "price_in_vat_max": 2200,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785614024/4524785614024_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785614017",
+   "item_name": "ティバーナ™ 石臼抹茶 マティーニ（スピリットフリー）",
+   "item_label": null,
+   "price_in_vat": 1700,
+   "price_in_vat_min": 1700,
+   "price_in_vat_max": 1700,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785614017/4524785614017_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785607828",
+   "item_name": "バレルエイジド マティーニ（スピリットフリー）",
+   "item_label": null,
+   "price_in_vat": 2400,
+   "price_in_vat_min": 2400,
+   "price_in_vat_max": 2400,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785607828/4524785607828_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785607835",
+   "item_name": "バレルエイジド アイリッシュ コーヒー（スピリットフリー）",
+   "item_label": null,
+   "price_in_vat": 2000,
+   "price_in_vat_min": 2000,
+   "price_in_vat_max": 2000,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785607835/4524785607835_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785597891",
+   "item_name": "中目黒 コーヒー ＆ ティー ドリップ",
+   "item_label": null,
+   "price_in_vat": 3300,
+   "price_in_vat_min": 3300,
+   "price_in_vat_max": 3300,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785597891/4524785597891_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785564350",
+   "item_name": "バレル エイジド カラヒージョ",
+   "item_label": null,
+   "price_in_vat": 2200,
+   "price_in_vat_min": 2200,
+   "price_in_vat_max": 2200,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785564350/4524785564350_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785516540",
+   "item_name": "アリビアーモ™  エスプレッソ トニック",
+   "item_label": null,
+   "price_in_vat": 1800,
+   "price_in_vat_min": 1800,
+   "price_in_vat_max": 1800,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785516540/4524785516540_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785430037",
+   "item_name": "スターバックス リザーブ エスプレッソ マティーニ",
+   "item_label": null,
+   "price_in_vat": 2400,
+   "price_in_vat_min": 2400,
+   "price_in_vat_max": 2400,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785430037/4524785430037_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785497283",
+   "item_name": "スターバックス リザーブ エスプレッソ マティーニ フライト",
+   "item_label": null,
+   "price_in_vat": 3600,
+   "price_in_vat_min": 3600,
+   "price_in_vat_max": 3600,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785497283/4524785497283_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785489493",
+   "item_name": "キネマ カプチーノ",
+   "item_label": null,
+   "price_in_vat": 2200,
+   "price_in_vat_min": 2200,
+   "price_in_vat_max": 2200,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785489493/4524785489493_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785516588",
+   "item_name": "シトラス コーヒーモーニ",
+   "item_label": null,
+   "price_in_vat": 1700,
+   "price_in_vat_min": 1700,
+   "price_in_vat_max": 1700,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785516588/4524785516588_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785489431",
+   "item_name": "シネマ カプチーノ",
+   "item_label": null,
+   "price_in_vat": 1700,
+   "price_in_vat_min": 1700,
+   "price_in_vat_max": 1700,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785489431/4524785489431_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785448889",
+   "item_name": "東京 レモンチェッロ サワー",
+   "item_label": null,
+   "price_in_vat": 2000,
+   "price_in_vat_min": 2000,
+   "price_in_vat_max": 2000,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785448889/4524785448889_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785384101",
+   "item_name": "ニュー トーキョー ファッション",
+   "item_label": null,
+   "price_in_vat": 2500,
+   "price_in_vat_min": 2500,
+   "price_in_vat_max": 2500,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785384101/4524785384101_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785490017",
+   "item_name": "コールド ブリュー モヒート",
+   "item_label": null,
+   "price_in_vat": 1700,
+   "price_in_vat_min": 1700,
+   "price_in_vat_max": 1700,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785490017/4524785490017_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785390225",
+   "item_name": "コールドブリュー ジン トニック",
+   "item_label": null,
+   "price_in_vat": 1500,
+   "price_in_vat_min": 1500,
+   "price_in_vat_max": 1500,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785390225/4524785390225_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785387218",
+   "item_name": "アイリッシュ コーヒー",
+   "item_label": null,
+   "price_in_vat": 1500,
+   "price_in_vat_min": 1500,
+   "price_in_vat_max": 1500,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785387218/4524785387218_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785387010",
+   "item_name": "ブラック＆ホワイト ルシアン",
+   "item_label": null,
+   "price_in_vat": 1400,
+   "price_in_vat_min": 1400,
+   "price_in_vat_max": 1400,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785387010/4524785387010_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  },
+  {
+   "item_code": "4524785489554",
+   "item_name": "カスカラ カシス フィズ",
+   "item_label": null,
+   "price_in_vat": 1500,
+   "price_in_vat_min": 1500,
+   "price_in_vat_max": 1500,
+   "price_starts_from": false,
+   "image_url": "https://asset.menu.starbucks.co.jp/public/sku_images/4524785489554/4524785489554_11.jpg",
+   "image_caption": null,
+   "brand_code": "starbucks-reserve-roastery-tokyo",
+   "brand_name": "STARBUCKS RESERVE® ROASTERY TOKYO",
+   "purchase_methods": [
+    "RESERVE_ROASTERY_TOKYO"
+   ],
+   "certain_stores": true,
+   "online_store_only_priority": false,
+   "custom_bottle": false,
+   "drink_ticket_flag": false,
+   "naire": false,
+   "gold_limited": false
+  }
+ ],
+ "aggs": {
+  "purchase_methods": [
+   {
+    "key": "RESERVE_ROASTERY_TOKYO",
+    "doc_count": 26
+   }
+  ],
+  "inventory": false,
+  "online_store_only_priority": false,
+  "brand": [
+   {
+    "key": "starbucks-reserve-roastery-tokyo",
+    "doc_count": 26
+   }
+  ],
+  "price": [
+   {
+    "key": "*-1000.0",
+    "to": 1000,
+    "doc_count": 0
+   },
+   {
+    "key": "1000.0-1500.0",
+    "from": 1000,
+    "to": 1500,
+    "doc_count": 2
+   },
+   {
+    "key": "1500.0-3000.0",
+    "from": 1500,
+    "to": 3000,
+    "doc_count": 22
+   },
+   {
+    "key": "3000.0-5000.0",
+    "from": 3000,
+    "to": 5000,
+    "doc_count": 2
+   },
+   {
+    "key": "5000.0-*",
+    "from": 5000,
+    "doc_count": 0
+   }
+  ],
+  "bean_classification": [],
+  "blend_and_single_origin": [],
+  "country_code_of_origin": [],
+  "whole_bean_acidity": [],
+  "whole_bean_body": [],
+  "grind_and_type": [],
+  "handling_md": []
+ }
+}
