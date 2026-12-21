@@ -3,7 +3,8 @@ import csv, json, os, sys, time, urllib.request, urllib.parse
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
-CATS = ["beverage", "drip", "espresso", "frappuccino", "tea", "beverage-others", "arriviamo"]
+CATS = ["beverage", "food", "beans"]  # beverage covers all drinks; sub-categories are tags of it
+SUBCATS = ["drip", "espresso", "frappuccino", "tea", "beverage-others", "arriviamo"]
 RAW = "data/raw"; os.makedirs(RAW, exist_ok=True)
 
 def get(url, referer="https://product.starbucks.co.jp/"):
@@ -22,18 +23,23 @@ def flat(d, p=""):
 
 def main():
     rows = {}
-    for c in CATS:
-        url = f"https://menu.starbucks.co.jp/api/v1/list?limit=100&category_code={c}"
-        try:
-            j = get(url, "https://menu.starbucks.co.jp/")
+    def pull(c):
+        got, start = [], 0
+        while True:
+            j = get(f"https://menu.starbucks.co.jp/api/v1/list?limit=100&category_code={c}&start={start}", "https://menu.starbucks.co.jp/")
+            items = j.get("item", []); got += items
+            if start == 0: json.dump(j, open(f"{RAW}/list_{c}.json", "w"), ensure_ascii=False, indent=1)
+            start += 100
+            if not items or start >= j.get("count", 0): return got, j.get("count", 0)
+            time.sleep(2)
+    for c in CATS + SUBCATS:
+        try: items, n = pull(c)
         except Exception as e:
             print("FAIL", c, e); continue
-        json.dump(j, open(f"{RAW}/list_{c}.json", "w"), ensure_ascii=False, indent=1)
-        items = j.get("item", [])
-        print(c, "count", j.get("count"), "got", len(items), flush=True)
+        print(c, "count", n, "got", len(items), flush=True)
         for it in items:
             r = rows.setdefault(it["item_code"], flat(it)); r.setdefault("categories", [])
-            r["categories"] = sorted(set(r["categories"]) | {c}) if isinstance(r["categories"], list) else r["categories"]
+            r["categories"] = sorted(set(r["categories"]) | {c})
         time.sleep(2)
     # catalogue (names JP/EN, JAN) for reference
     try:
@@ -49,6 +55,15 @@ def main():
         json.dump(j, open(f"{RAW}/customize_sample_{first}.json", "w"), ensure_ascii=False, indent=1)
     except Exception as e:
         print("customize FAIL", e)
+    prev = {}
+    if os.path.exists("data/prices.csv"):
+        prev = {r["item_code"]: r for r in csv.DictReader(open("data/prices.csv", encoding="utf-8"))}
+    if prev:
+        if len(rows) < 0.8 * len(prev): print("REJECT: item count fell", len(prev), "->", len(rows)); sys.exit(2)
+        bad = [k for k, r in rows.items() if not (50 <= (r.get("price_in_vat") or 0) <= 20000)]
+        if len(bad) > 5: print("REJECT: out-of-range prices", bad[:5]); sys.exit(2)
+        ch = sum(1 for k, r in rows.items() if k in prev and str(prev[k]["price_in_vat"]) != str(r["price_in_vat"]))
+        print("price changes:", ch, "new:", len(set(rows) - set(prev)), "gone:", len(set(prev) - set(rows)))
     cols = sorted({k for r in rows.values() for k in r})
     with open("data/prices.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols); w.writeheader()
