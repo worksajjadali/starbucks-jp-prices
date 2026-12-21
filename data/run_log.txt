@@ -1,24 +1,12 @@
-200 https://menu.starbucks.co.jp/api/v1/list?limit=100&category_code=beverage&offset=100
-    {"count":200,"current_timestamp":"20261221135427","item":[{"item_code":"4524785000018","item_name":"\u30d6\u30ea\u30e5\u30fc\u30c9 \u30b3\u30fc\u30d2\u30fc","item_label":null,"price_in_vat":415,"price_in_vat_min":415,"price_in_vat_max":565,"price_starts_from":true,"image_url":"https:\/\/asset.menu.starbucks.co.jp\/public\/sku_images\/4524785000018\/4524785000018_11.jpg","image_caption":null,"brand_code":"starbucks-coffee","brand_name":"STARBUCKS COFFEE","purchase_methods":["STARBUCKS_COFFEE"],"certain_stores":false,"online_store_only_priority":false,"custom_bottle":false,"drink_ticket_flag":fa
-200 https://menu.starbucks.co.jp/api/v1/list?limit=100&category_code=beverage&page=2
-    {"count":200,"current_timestamp":"20261221135428","item":[{"item_code":"4524785000018","item_name":"\u30d6\u30ea\u30e5\u30fc\u30c9 \u30b3\u30fc\u30d2\u30fc","item_label":null,"price_in_vat":415,"price_in_vat_min":415,"price_in_vat_max":565,"price_starts_from":true,"image_url":"https:\/\/asset.menu.starbucks.co.jp\/public\/sku_images\/4524785000018\/4524785000018_11.jpg","image_caption":null,"brand_code":"starbucks-coffee","brand_name":"STARBUCKS COFFEE","purchase_methods":["STARBUCKS_COFFEE"],"certain_stores":false,"online_store_only_priority":false,"custom_bottle":false,"drink_ticket_flag":fa
-200 https://menu.starbucks.co.jp/api/v1/list?limit=100&category_code=beverage&start=100
-    {"count":200,"current_timestamp":"20261221135429","item":[{"item_code":"4524785608559","item_name":"\u30c8\u30a5\u30c7\u30a4\u30ba \u30b3\u30fc\u30d2\u30fc","item_label":null,"price_in_vat":690,"price_in_vat_min":690,"price_in_vat_max":690,"price_starts_from":false,"image_url":"https:\/\/asset.menu.starbucks.co.jp\/public\/sku_images\/4524785608559\/4524785608559_11.jpg","image_caption":null,"brand_code":"starbucks-reserve","brand_name":"STARBUCKS RESERVE\u00ae","purchase_methods":["RESERVE_CAFE"],"certain_stores":true,"online_store_only_priority":false,"custom_bottle":false,"drink_ticket_flag
-400 https://menu.starbucks.co.jp/api/v1/list?limit=250&category_code=beverage
-    {"code":400,"message":{"limit":["\u5024\u304c\u4e0d\u6b63\u3067\u3059: \u53d6\u5f97\u4ef6\u6570"]}}
-200 https://menu.starbucks.co.jp/skus/user-info?jan_codes%5B%5D=4524785000025&type=item
-    []
-404 https://menu.starbucks.co.jp/api/v1/item/4524785000025
-    {"message":"The route api\/v1\/item\/4524785000025 could not be found.","code":404}
-404 https://menu.starbucks.co.jp/api/v1/items/4524785000025
-    {"message":"The route api\/v1\/items\/4524785000025 could not be found.","code":404}
-404 https://menu.starbucks.co.jp/api/v1/sku/4524785000025
-    {"message":"The route api\/v1\/sku\/4524785000025 could not be found.","code":404}
-200 https://menu.starbucks.co.jp/api/v1/list?limit=100&category_code=food
-    {"count":78,"current_timestamp":"20261221135432","item":[{"item_code":"4524785648579","item_name":"\u30cb\u30e5\u30fc\u30e8\u30fc\u30af\u30c1\u30fc\u30ba\u30b1\u30fc\u30ad","item_label":null,"price_in_vat":520,"price_in_vat_min":520,"price_in_vat_max":520,"price_starts_from":false,"image_url":"https:\/\/asset.menu.starbucks.co.jp\/public\/sku_images\/4524785648579\/4524785648579_11.jpg","image_caption":null,"brand_code":"starbucks-coffee","brand_name":"STARBUCKS COFFEE","purchase_methods":["STARBUCKS_COFFEE"],"certain_stores":false,"online_store_only_priority":false,"custom_bottle":false,"drin
-404 https://menu.starbucks.co.jp/api/v1/list?limit=100&category_code=whole-bean
-    {"message":"\u4e00\u81f4\u3059\u308b\u30ab\u30c6\u30b4\u30ea\u30fc\/\u30bf\u30b0\u304c\u898b\u3064\u304b\u3089\u306a\u3044\u3001\u307e\u305f\u306f\u516c\u958b\u7d42\u4e86\u3057\u3066\u3044\u307e\u3059
-400 https://menu.starbucks.co.jp/api/v1/list?limit=100
-    {"code":400,"message":{"category_code|tag":["\u4e0d\u6b63\u306a\u30ea\u30af\u30a8\u30b9\u30c8"]}}
-200 https://d3vgbguy0yofad.cloudfront.net/common/json/header/os_header_productList.json
-    {"product_category_image":{"beverage":"https:\/\/asset.menu.starbucks.co.jp\/public\/sku_images\/4524785657328\/4524785657328_1_s.jpg","food":"https:\/\/asset.menu.starbucks.co.jp\/public\/sku_images\/4524785648777\/4524785648777_1_s.jpg","beans":"https:\/\/asset.menu.starbucks.co.jp\/public\/sku_images\/4524785564466\/4524785564466_1_s.jpg"},"os_recommends":[{"product_name":"[\u4e88\u7d04\u8ca9\u58f2\uff1a2027\u5e745\u6708\u4e2d\u65ec\u9803\u304a\u5c4a\u3051\u4e88\u5b9a] \u30db\u30ea\u30c7\u30fc2026\u30ae\u30d5\u30c8\u30dc\u30c3\u30af\u30b9\u5165\u308a\u30b9\u30c6\u30f3\u30ec\u30b9TOGO\u30dc\
+beverage count 200 got 200
+food count 78 got 78
+beans count 109 got 109
+drip count 29 got 29
+espresso count 53 got 53
+frappuccino count 31 got 31
+tea count 51 got 51
+beverage-others count 10 got 10
+arriviamo count 26 got 26
+catalogue rows <class 'dict'>
+price changes: 0 new: 187 gone: 0
+items 387
