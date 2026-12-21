@@ -1,0 +1,34 @@
+KFC 200 257012 prices 0 pdf 0 nextdata False json 0 https://www.kfc.co.jp/menu
+バーガーキング 200 3203 prices 0 pdf 0 nextdata False json 0 
+はま寿司 200 758573 prices 2380 pdf 3 nextdata False json 0 
+吉野家 200 48958 prices 6 pdf 0 nextdata False json 0 
+すき家 200 30249 prices 0 pdf 9 nextdata False json 0 
+松屋 200 17402 prices 0 pdf 0 nextdata False json 0 
+松のや 200 13625 prices 0 pdf 0 nextdata False json 0 
+ほっともっと 200 295971 prices 0 pdf 0 nextdata False json 0 
+日高屋 <urlopen error [Errno -2] Name or servic 0 prices 0 pdf 0 nextdata False json 0 
+丸亀製麺 200 219790 prices 1 pdf 0 nextdata True json 0 
+ドトール 404 0 prices 0 pdf 0 nextdata False json 0 
+山岡家 200 27126 prices 0 pdf 1 nextdata False json 0 https://www.yamaokaya.com/
+鳥貴族 200 48519 prices 0 pdf 7 nextdata False json 0 https://torikizoku.co.jp/menu/
+ピザハット 200 3661 prices 0 pdf 0 nextdata False json 0 
+ドミノピザ 200 294625 prices 3 pdf 0 nextdata False json 2 
+サーティワン 404 0 prices 0 pdf 0 nextdata False json 0 
+ミスド 404 0 prices 0 pdf 0 nextdata False json 0 
+コメダ 200 22401 prices 0 pdf 1 nextdata False json 0 
+ゴンチャ <urlopen error [Errno -5] No address ass 0 prices 0 pdf 0 nextdata False json 0 
+スシロー 200 54442 prices 0 pdf 2 nextdata False json 0 
+大戸屋 200 19169 prices 0 pdf 0 nextdata False json 0 https://www.ootoya.com/menu
+天下一品 403 0 prices 0 pdf 0 nextdata False json 0 
+ロッテリア 200 218 prices 0 pdf 0 nextdata False json 0 
+銀だこ 200 214495 prices 0 pdf 2 nextdata True json 0 
+星乃珈琲 403 0 prices 0 pdf 0 nextdata False json 0 
+マクドナルド 200 128960 prices 0 pdf 0 nextdata False json 4 
+すかいらーく ジョナサン 200 15771 prices 0 pdf 1 nextdata False json 2 
+バーミヤン 200 15594 prices 0 pdf 1 nextdata False json 2 
+しゃぶ葉 404 0 prices 0 pdf 0 nextdata False json 0 
+ココス 200 21572 prices 0 pdf 0 nextdata False json 0 
+ロイヤルホスト 200 8915 prices 2 pdf 6 nextdata False json 0 
+ココイチ 200 23593 prices 3 pdf 3 nextdata False json 0 
+一蘭 200 16278 prices 0 pdf 0 nextdata False json 0 
+ゆめや <urlopen error [Errno -2] Name or servic 0 prices 0 pdf 0 nextdata False json 0 
