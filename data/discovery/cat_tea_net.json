@@ -1,0 +1,14 @@
+[
+ {
+  "url": "https://d3vgbguy0yofad.cloudfront.net/common/json/header/os_header_productList.json",
+  "status": 200,
+  "ct": "application/json",
+  "head": "{\"product_category_image\":{\"beverage\":\"https:\\/\\/asset.menu.starbucks.co.jp\\/public\\/sku_images\\/4524785657328\\/4524785657328_1_s.jpg\",\"food\":\"https:\\/\\/asset.menu.starbucks.co.jp\\/public\\/sku_images\\/4524785648777\\/4524785648777_1_s.jpg\",\"beans\":\"https:\\/\\/asset.menu.starbucks.co.jp\\/public\\/sku_images\\/4524785564466\\/4524785564466_1_s.jpg\"},\"os_recommends\":[{\"product_name\":\"[\\u4e88\\u7d04\\u8ca9\\u"
+ },
+ {
+  "url": "https://menu.starbucks.co.jp/api/v1/list?limit=100&category_code=tea",
+  "status": 200,
+  "ct": "application/json",
+  "head": "{\"count\":51,\"current_timestamp\":\"20261221135204\",\"item\":[{\"item_code\":\"4524785343993\",\"item_name\":\"\\u30b8\\u30e7\\u30a4\\u30d5\\u30eb\\u30e1\\u30c9\\u30ec\\u30fc \\u30c6\\u30a3\\u30fc \\u30e9\\u30c6\",\"item_label\":null,\"price_in_vat\":540,\"price_in_vat_min\":540,\"price_in_vat_max\":690,\"price_starts_from\":false,\"image_url\":\"https:\\/\\/asset.menu.starbucks.co.jp\\/public\\/sku_images\\/4524785343993\\/4524785343993_11.j"
+ }
+]
